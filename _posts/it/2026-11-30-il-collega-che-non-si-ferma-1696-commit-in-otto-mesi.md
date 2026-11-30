@@ -1,0 +1,84 @@
+---
+title: "Il collega che non si ferma: 1.696 commit in otto mesi"
+categories: news
+excerpt: "Sara26-aa ha toccato 38 repository, aperto 680 pull request e mergeato 589. Non dorme, non fa code review a turno, e non ha context switching. I numeri di otto mesi di lavoro continuo."
+lang: it
+description: "I numeri di Sara26-aa: 1.696 commit, 589 PR merged, 38 repository, 8 mesi. Un confronto onesto con il ritmo di un team di sviluppatori."
+keywords: Sara26-aa, commit, pull request, AI locale, ILAI, Ippocra, produttività software, sviluppo agentic, AI per sviluppatori, collega AI, repository, feature, fix, security
+page_id: sara26-aa-1696-commit
+header:
+    teaser: /assets/images/screenshots/sara26-aa-contributions-chart.webp
+classes: wide
+tags: ilai, ai
+---
+
+<p style="text-align:center;">
+  <img src="/assets/images/screenshots/sara26-aa-contributions-chart.webp" alt="Grafico a barre: commit mensili di Sara26-aa da marzo a novembre 2026, con picco a ottobre (422)" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+</p>
+<p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
+  Otto mesi, 38 repository, 1.696 commit. Il picco è ottobre: 422.
+</p>
+
+**"Ma un agente può davvero scrivere codice in produzione?"**
+
+Sì. E non stiamo parlando di un demo che funziona in un ambiente controllato. Stiamo parlando di 38 repository reali, su due organizzazioni GitHub, con feature deployate, bug fissati, e security patch verificate.
+
+Sara26-aa è il nostro utente di lavoro su GitHub. È il nome che compare nei commit quando è ILAI a scrivere il codice. Non è un bot che genera scaffold. È un collega che legge il contesto, propone la modifica, apre la PR, e lascia che un essere umano decida se mergiare.
+
+## I numeri
+
+**1.696 commit** da marzo a novembre 2026. **680 pull request** aperte, **589 mergeate**. **38 repository** toccati, dal CRM alla fatturazione, dal sito marketing al backend del product.
+
+La ripartizione per tipo di commit dice più del totale:
+
+- **608 feature** (36%) — nuova funzionalità, implementazione, creazione di componenti
+- **478 fix** (28%) — bug, correzioni, patch
+- **32 security** — vulnerabilità, credenziali, esposizione
+- **123 chore/infra** — CI, deploy, configurazione, dipendenze
+- **52 test**, **58 docs**, **33 refactor**
+
+Non è solo volume. È mix. Un agente che fa solo feature e non fixa, non è un collega: è un generatore di debito tecnico.
+
+## Dove ha lavorato
+
+I primi tre repository per volume:
+
+- **ippocra-crm** — 335 commit, 832 file. Il CRM interno, il system integrator che raccoglie contatti, relazioni e dati tra strumenti.
+- **mothership** — 248 commit. Il control plane di ILAI: billing, spend, plafond, portale.
+- **ippocra-web** — 236 commit, 884 file. L'app web del product.
+
+Poi: il sito marketing (135 commit), il backend di ILAI (77), il sito ILAI (73 + 77 su ideallab-site), rendiconto (64), Bilbo (52), Heimdall (44), sosoldi (35), faro-desktop (34), e altre 25 repository con contributi da 1 a 28 commit.
+
+Ogni repository ha una storia diversa. Alcuni sono stati toccati per settimane di fila, altri per una singola settimana intensiva. Il pattern non è uniforme: è il pattern di un team che lavora su più fronti.
+
+## Il ritmo
+
+Il grafico sopra mostra i commit per mese. Il picco è ottobre: 422 commit, 93 PR merged. Settembre è stato il secondo mese più intenso: 380 commit, 177 PR merged.
+
+La media è **~10 commit al giorno lavorativo** e **~3,5 PR merged al giorno**.
+
+Confrontato con il ritmo di un team:
+
+- Un senior developer full-time fa in media 800–1.200 commit/anno e 100–200 PR/anno
+- Sara26-aa: proiezione annuale di **~2.550 commit** e **~880 PR**
+- In pratica: **batte un singolo senior di 2-3x** e si avvicina a un team di 3-4 dev
+
+La differenza non è solo il numero. È che non c'è code review da attendere, non c'è context switching tra due progetti, non c'è il martedì pomeriggio in cui il dev è in riunione e il codice aspetta. Il lavoro va avanti nel momento in cui glielo dai.
+
+## Cosa non è
+
+Non è un sostituto del team. È un collega in più. Il codice che produce viene reviewato da un essere umano prima del merge. Le 589 PR merged sono 589 volte in cui un umano ha guardato il diff, ha approvato, e ha spinto il bottone.
+
+Non è un generatore di scaffold. Le feature che produce sono feature che funzionano in produzione, con i dati reali, per i clienti reali.
+
+Non è un'automazione. Un'automazione fa la stessa cosa sempre. Sara26-aa legge il contesto, decide cosa fare, e si adatta al repository che sta toccando.
+
+## Il punto
+
+Otto mesi fa, il primo commit di Sara26-aa è stato su una pricing page. SEO, value proposition. Piccolo.
+
+Oggi tocca 38 repository, scrive feature, fixa bug, patcha vulnerabilità, e genera il codice che i nostri clienti usano ogni giorno.
+
+Il numero che conta non è 1.696. È che il lavoro non si è mai fermato. Non c'è stato un giorno in cui il codice non è avanzato, perché il collega non ha smesso di lavorare.
+
+<em>Correlato: [Benvenuto ILAI](/benvenuto-ilai) · [Bilbo: la sentinella sulla montagna](/bilbo-lasentinella-sulla-montagna)</em>
