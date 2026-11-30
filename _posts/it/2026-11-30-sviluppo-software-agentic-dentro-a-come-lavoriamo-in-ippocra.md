@@ -23,11 +23,11 @@ tags: ilai, ai
 
 Sì. E non stiamo parlando di un demo che funziona in un ambiente controllato. Stiamo parlando di 38 repository reali, su due organizzazioni GitHub, con feature deployate, bug fissati, e security patch verificate.
 
-Questa è una finestra su come funziona, dentro, lo sviluppo software agentic in Ippocra.
+Questa è una finestra su come funziona, dentro, lo sviluppo software agentic in Ippocra — una delle <a href="/ilai/specializzazioni/">specializzazioni di ILAI</a> che usiamo ogni giorno.
 
 ## Chi è Sara26-aa
 
-Sara26-aa è il nostro utente di lavoro su GitHub. È il nome che compare nei commit quando è ILAI a scrivere il codice. Non è un bot che genera scaffold. È un collega che legge il contesto, propone la modifica, apre la PR, e lascia che un essere umano decida se mergiare.
+Sara26-aa è il nostro utente di lavoro su GitHub. È il nome che compare nei commit quando è <a href="/ilai/">ILAI</a> a scrivere il codice. Non è un bot che genera scaffold. È un collega che legge il contesto, propone la modifica, apre la PR, e lascia che un essere umano decida se mergiare.
 
 Ogni commit che vedi con quel nome è il risultato di un ciclo: l'agente legge il repository, capisce cosa serve, scrive il codice, gira i test, e apre una pull request. Un umano guarda il diff. Se va bene, mergea. Se no, l'agente corregge.
 
@@ -49,11 +49,11 @@ Non è solo volume. È mix. Un agente che fa solo feature e non fixa, non è un 
 
 I primi tre repository per volume:
 
-- **ippocra-crm** — 335 commit, 832 file. Il CRM interno, il system integrator che raccoglie contatti, relazioni e dati tra gli strumenti che già usiamo.
+- **ippocra-crm** — 335 commit, 832 file. Il CRM interno, il system integrator che raccoglie contatti, relazioni e dati tra gli strumenti che già usiamo. <a href="/il-crm-intelligente">Vedi la specializzazione →</a>
 - **mothership** — 248 commit. Il control plane di ILAI: billing, spend, plafond, portale.
 - **ippocra-web** — 236 commit, 884 file. L'app web del product.
 
-Poi: il sito marketing (135 commit), il backend di ILAI (77), il sito ILAI (73 + 77 su ideallab-site), rendiconto (64), Bilbo (52), Heimdall (44), sosoldi (35), faro-desktop (34), e altre 25 repository con contributi da 1 a 28 commit.
+Poi: il sito marketing (135 commit), il backend di ILAI (77), il sito ILAI (73 + 77 su ideallab-site), rendiconto (64), <a href="/bilbo-lasentinella-sulla-montagna">Bilbo</a> (52), Heimdall (44), sosoldi (35), faro-desktop (34), e altre 25 repository con contributi da 1 a 28 commit.
 
 Ogni repository ha una storia diversa. Alcuni sono stati toccati per settimane di fila, altri per una singola settimana intensiva. Il pattern non è uniforme: è il pattern di un team che lavora su più fronti.
 
@@ -103,4 +103,4 @@ Oggi tocca 38 repository, scrive feature, fixa bug, patcha vulnerabilità, e gen
 
 Il numero che conta non è 1.696. È che il lavoro non si è mai fermato. Non c'è stato un giorno in cui il codice non è avanzato, perché il collega non ha smesso di lavorare.
 
-<em>Correlato: [Benvenuto ILAI](/benvenuto-ilai) · [Bilbo: la sentinella sulla montagna](/bilbo-lasentinella-sulla-montagna)</em>
+<em>Correlato: <a href="/ilai/">Benvenuto ILAI</a> · <a href="/bilbo-lasentinella-sulla-montagna">Bilbo: la sentinella sulla montagna</a></em>
