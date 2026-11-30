@@ -1,10 +1,10 @@
 ---
-title: "Il collega che non si ferma: 1.696 commit in otto mesi"
+title: "Sviluppo software agentic: dentro a come lavoriamo in Ippocra"
 categories: news
-excerpt: "Sara26-aa ha toccato 38 repository, aperto 680 pull request e mergeato 589. Non dorme, non fa code review a turno, e non ha context switching. I numeri di otto mesi di lavoro continuo."
+excerpt: "Non è un demo. È un collega che tocca 38 repository, apre 589 PR, e lascia che un umano decida se mergiare. Dentro a come funziona lo sviluppo software agentic in Ippocra."
 lang: it
-description: "I numeri di Sara26-aa: 1.696 commit, 589 PR merged, 38 repository, 8 mesi. Un confronto onesto con il ritmo di un team di sviluppatori."
-keywords: Sara26-aa, commit, pull request, AI locale, ILAI, Ippocra, produttività software, sviluppo agentic, AI per sviluppatori, collega AI, repository, feature, fix, security
+description: "Come funziona lo sviluppo software agentic in Ippocra: Sara26-aa tocca 38 repository, apre 589 PR, e un umano reviewa ogni merge. I numeri di otto mesi di lavoro continuo."
+keywords: sviluppo software agentic, Sara26-aa, commit, pull request, AI locale, ILAI, Ippocra, agentic development, AI per sviluppatori, collega AI, repository, code review, feature, fix, security
 page_id: sara26-aa-1696-commit
 header:
     teaser: /assets/images/screenshots/sara26-aa-contributions-chart.webp
@@ -23,9 +23,15 @@ tags: ilai, ai
 
 Sì. E non stiamo parlando di un demo che funziona in un ambiente controllato. Stiamo parlando di 38 repository reali, su due organizzazioni GitHub, con feature deployate, bug fissati, e security patch verificate.
 
+Questa è una finestra su come funziona, dentro, lo sviluppo software agentic in Ippocra.
+
+## Chi è Sara26-aa
+
 Sara26-aa è il nostro utente di lavoro su GitHub. È il nome che compare nei commit quando è ILAI a scrivere il codice. Non è un bot che genera scaffold. È un collega che legge il contesto, propone la modifica, apre la PR, e lascia che un essere umano decida se mergiare.
 
-## I numeri
+Ogni commit che vedi con quel nome è il risultato di un ciclo: l'agente legge il repository, capisce cosa serve, scrive il codice, gira i test, e apre una pull request. Un umano guarda il diff. Se va bene, mergea. Se no, l'agente corregge.
+
+## I numeri di otto mesi
 
 **1.696 commit** da marzo a novembre 2026. **680 pull request** aperte, **589 mergeate**. **38 repository** toccati, dal CRM alla fatturazione, dal sito marketing al backend del product.
 
@@ -37,13 +43,13 @@ La ripartizione per tipo di commit dice più del totale:
 - **123 chore/infra** — CI, deploy, configurazione, dipendenze
 - **52 test**, **58 docs**, **33 refactor**
 
-Non è solo volume. È mix. Un agente che fa solo feature e non fixa, non è un collega: è un generatore di debito tecnico.
+Non è solo volume. È mix. Un agente che fa solo feature e non fixa, non è un collega: è un generatore di debito tecnico. Il fatto che 28% del lavoro sia fix — bug che l'agente ha trovato, capito, e corretto — dice che sta lavorando su codice esistente, non solo su greenfield.
 
-## Dove ha lavorato
+## Dove lavora
 
 I primi tre repository per volume:
 
-- **ippocra-crm** — 335 commit, 832 file. Il CRM interno, il system integrator che raccoglie contatti, relazioni e dati tra strumenti.
+- **ippocra-crm** — 335 commit, 832 file. Il CRM interno, il system integrator che raccoglie contatti, relazioni e dati tra gli strumenti che già usiamo.
 - **mothership** — 248 commit. Il control plane di ILAI: billing, spend, plafond, portale.
 - **ippocra-web** — 236 commit, 884 file. L'app web del product.
 
@@ -64,6 +70,18 @@ Confrontato con il ritmo di un team:
 - In pratica: **batte un singolo senior di 2-3x** e si avvicina a un team di 3-4 dev
 
 La differenza non è solo il numero. È che non c'è code review da attendere, non c'è context switching tra due progetti, non c'è il martedì pomeriggio in cui il dev è in riunione e il codice aspetta. Il lavoro va avanti nel momento in cui glielo dai.
+
+## Il processo
+
+Detto "aggiungi il supporto per X nel repository Y", il ciclo è questo:
+
+**Legge.** Apre il repository, legge il codice esistente, capisce la struttura, trova dove si inserisce la modifica. Non parte da zero: parte da quello che c'è.
+
+**Propone.** Scrive il codice, gira i test, apre una pull request con il diff, la descrizione, e la motivazione. Una PR che un essere umano può leggere, approvare, o rifiutare.
+
+**Verifica.** Se i test sono verdi, la PR è pronta. Se sono rossi, corregge e riapre. Non mergea da solo: il merge è sempre una decisione umana.
+
+**Migliora.** Dopo il merge, se il codice viene toccato da un bug o da una feature successiva, l'agente lo aggiorna. Non lascia il codice che ha scritto e se ne va.
 
 ## Cosa non è
 

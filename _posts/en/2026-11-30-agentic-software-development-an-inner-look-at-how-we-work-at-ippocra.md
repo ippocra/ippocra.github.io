@@ -1,10 +1,10 @@
 ---
-title: "The colleague who doesn't stop: 1,696 commits in eight months"
+title: "Agentic software development: an inner look at how we work at Ippocra"
 categories: news
-excerpt: "Sara26-aa touched 38 repositories, opened 680 pull requests, and merged 589. It doesn't sleep, doesn't wait for code review slots, and doesn't context-switch. The numbers of eight months of continuous work."
+excerpt: "It's not a demo. It's a colleague that touches 38 repositories, opens 589 PRs, and lets a human decide whether to merge. An inner look at agentic software development at Ippocra."
 lang: en
-description: "Sara26-aa's numbers: 1,696 commits, 589 merged PRs, 38 repositories, 8 months. An honest comparison with the pace of a development team."
-keywords: Sara26-aa, commits, pull requests, local AI, ILAI, Ippocra, software productivity, agentic development, AI for developers, AI colleague, repositories, features, fixes, security
+description: "How agentic software development works at Ippocra: Sara26-aa touches 38 repositories, opens 589 PRs, and a human reviews every merge. The numbers of eight months of continuous work."
+keywords: agentic software development, Sara26-aa, commits, pull requests, local AI, ILAI, Ippocra, agentic development, AI for developers, AI colleague, repositories, code review, features, fixes, security
 page_id: sara26-aa-1696-commit
 header:
     teaser: /assets/images/screenshots/sara26-aa-contributions-chart.webp
@@ -23,9 +23,15 @@ tags: ilai, ai
 
 Yes. And we're not talking about a demo that works in a controlled environment. We're talking about 38 real repositories, across two GitHub organizations, with features deployed, bugs fixed, and security patches verified.
 
+This is a window into how agentic software development works, inside, at Ippocra.
+
+## Who is Sara26-aa
+
 Sara26-aa is our working user on GitHub. It's the name that appears in commits when ILAI is writing the code. It's not a bot that generates scaffolds. It's a colleague that reads the context, proposes the change, opens the PR, and lets a human decide whether to merge.
 
-## The numbers
+Every commit you see with that name is the result of a cycle: the agent reads the repository, understands what's needed, writes the code, runs the tests, and opens a pull request. A human looks at the diff. If it's good, they merge. If not, the agent corrects.
+
+## The numbers of eight months
 
 **1,696 commits** from March to November 2026. **680 pull requests** opened, **589 merged**. **38 repositories** touched, from the CRM to invoicing, from the marketing site to the product backend.
 
@@ -37,13 +43,13 @@ The breakdown by commit type says more than the total:
 - **123 chore/infra** — CI, deployment, configuration, dependencies
 - **52 tests**, **58 docs**, **33 refactors**
 
-It's not just volume. It's mix. An agent that only writes features and doesn't fix things isn't a colleague: it's a technical debt generator.
+It's not just volume. It's mix. An agent that only writes features and doesn't fix things isn't a colleague: it's a technical debt generator. The fact that 28% of the work is fixes — bugs the agent found, understood, and corrected — says it's working on existing code, not just greenfield.
 
-## Where it worked
+## Where it works
 
 The top three repositories by volume:
 
-- **ippocra-crm** — 335 commits, 832 files. The internal CRM, the system integrator that collects contacts, relationships, and data across tools.
+- **ippocra-crm** — 335 commits, 832 files. The internal CRM, the system integrator that collects contacts, relationships, and data across the tools we already use.
 - **mothership** — 248 commits. The ILAI control plane: billing, spend, plafond, portal.
 - **ippocra-web** — 236 commits, 884 files. The product's web app.
 
@@ -64,6 +70,18 @@ Compared to a team's pace:
 - In practice: **outpaces a single senior by 2-3x** and approaches a team of 3-4 devs
 
 The difference isn't just the number. It's that there's no code review waiting, no context switching between two projects, no Tuesday afternoon when the dev is in a meeting and the code is waiting. The work moves forward the moment you give it to him.
+
+## The process
+
+Said "add support for X in repository Y," the cycle is this:
+
+**Reads.** Opens the repository, reads the existing code, understands the structure, finds where the change fits. It doesn't start from zero: it starts from what's there.
+
+**Proposes.** Writes the code, runs the tests, opens a pull request with the diff, the description, and the rationale. A PR that a human can read, approve, or reject.
+
+**Verifies.** If the tests are green, the PR is ready. If they're red, it corrects and reopens. It doesn't merge on its own: the merge is always a human decision.
+
+**Improves.** After the merge, if the code is touched by a bug or a subsequent feature, the agent updates it. It doesn't leave the code it wrote and walk away.
 
 ## What it's not
 
