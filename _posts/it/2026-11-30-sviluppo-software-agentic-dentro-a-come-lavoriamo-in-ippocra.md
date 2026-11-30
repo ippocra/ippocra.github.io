@@ -3,17 +3,17 @@ title: "Sviluppo software agentic: dentro a come lavoriamo in Ippocra"
 categories: news
 excerpt: "Non è un demo. È un collega che tocca 38 repository, apre 589 PR, e lascia che un umano decida se mergiare. Dentro a come funziona lo sviluppo software agentic in Ippocra."
 lang: it
-description: "Come funziona lo sviluppo software agentic in Ippocra: Sara26-aa tocca 38 repository, apre 589 PR, e un umano reviewa ogni merge. I numeri di otto mesi di lavoro continuo."
+description: "Come funziona lo sviluppo agentic in Ippocra: 38 repository, 589 PR, e un umano su ogni merge. Otto mesi di numeri reali."
 keywords: sviluppo software agentic, Sara26-aa, commit, pull request, AI locale, ILAI, Ippocra, agentic development, AI per sviluppatori, collega AI, repository, code review, feature, fix, security
-page_id: sara26-aa-1696-commit
+page_id: sviluppo-software-agentic-ippocra
 header:
-    teaser: /assets/images/screenshots/agentic-dev-teaser.webp
+    teaser: /assets/images/screenshots/agentic-software-development-inner-look.webp
 classes: wide
 tags: ilai, ai
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/agentic-dev-teaser.webp" alt="Acquerello: una mano umana taglia un ramo di linee git, una mano cristallina teal lo innesta — il passaggio di mano" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/agentic-software-development-inner-look.webp" alt="Acquerello: una mano umana taglia un ramo di linee git, una mano cristallina teal lo innesta — il passaggio di mano" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
   Otto mesi, 38 repository, 1.696 commit. Il picco è ottobre: 422.

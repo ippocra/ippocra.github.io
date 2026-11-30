@@ -3,17 +3,17 @@ title: "Agentic software development: an inner look at how we work at Ippocra"
 categories: news
 excerpt: "It's not a demo. It's a colleague that touches 38 repositories, opens 589 PRs, and lets a human decide whether to merge. An inner look at agentic software development at Ippocra."
 lang: en
-description: "How agentic software development works at Ippocra: Sara26-aa touches 38 repositories, opens 589 PRs, and a human reviews every merge. The numbers of eight months of continuous work."
+description: "How agentic development works at Ippocra: 38 repos, 589 PRs, a human on every merge. Eight months of real numbers."
 keywords: agentic software development, Sara26-aa, commits, pull requests, local AI, ILAI, Ippocra, agentic development, AI for developers, AI colleague, repositories, code review, features, fixes, security
-page_id: sara26-aa-1696-commit
+page_id: agentic-software-development-ippocra
 header:
-    teaser: /assets/images/screenshots/agentic-dev-teaser.webp
+    teaser: /assets/images/screenshots/agentic-software-development-inner-look.webp
 classes: wide
 tags: ilai, ai
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/agentic-dev-teaser.webp" alt="Watercolor: a human hand cuts a git branch, a crystalline teal hand grafts it — the handover" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/agentic-software-development-inner-look.webp" alt="Watercolor: a human hand cuts a git branch, a crystalline teal hand grafts it — the handover" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
   Eight months, 38 repositories, 1,696 commits. The peak is October: 422.
