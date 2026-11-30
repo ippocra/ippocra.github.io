@@ -7,13 +7,13 @@ description: "Come funziona lo sviluppo software agentic in Ippocra: Sara26-aa t
 keywords: sviluppo software agentic, Sara26-aa, commit, pull request, AI locale, ILAI, Ippocra, agentic development, AI per sviluppatori, collega AI, repository, code review, feature, fix, security
 page_id: sara26-aa-1696-commit
 header:
-    teaser: /assets/images/screenshots/sara26-aa-contributions-chart.webp
+    teaser: /assets/images/screenshots/agentic-dev-teaser.webp
 classes: wide
 tags: ilai, ai
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/sara26-aa-contributions-chart.webp" alt="Grafico a barre: commit mensili di Sara26-aa da marzo a novembre 2026, con picco a ottobre (422)" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/agentic-dev-teaser.webp" alt="Acquerello: una mano umana taglia un ramo di linee git, una mano cristallina teal lo innesta — il passaggio di mano" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
   Otto mesi, 38 repository, 1.696 commit. Il picco è ottobre: 422.
@@ -57,9 +57,13 @@ Poi: il sito marketing (135 commit), il backend di ILAI (77), il sito ILAI (73 +
 
 Ogni repository ha una storia diversa. Alcuni sono stati toccati per settimane di fila, altri per una singola settimana intensiva. Il pattern non è uniforme: è il pattern di un team che lavora su più fronti.
 
+<p style="text-align:center;">
+  <img src="/assets/images/screenshots/sara26-aa-contributions-chart.webp" alt="Grafico a barre: commit mensili di Sara26-aa da marzo a novembre 2026, con picco a ottobre (422)" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+</p>
+
 ## Il ritmo
 
-Il grafico sopra mostra i commit per mese. Il picco è ottobre: 422 commit, 93 PR merged. Settembre è stato il secondo mese più intenso: 380 commit, 177 PR merged.
+I commit per mese, con il picco a ottobre (422) e settembre al secondo posto (380):
 
 La media è **~10 commit al giorno lavorativo** e **~3,5 PR merged al giorno**.
 

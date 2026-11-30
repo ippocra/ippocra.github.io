@@ -7,13 +7,13 @@ description: "How agentic software development works at Ippocra: Sara26-aa touch
 keywords: agentic software development, Sara26-aa, commits, pull requests, local AI, ILAI, Ippocra, agentic development, AI for developers, AI colleague, repositories, code review, features, fixes, security
 page_id: sara26-aa-1696-commit
 header:
-    teaser: /assets/images/screenshots/sara26-aa-contributions-chart.webp
+    teaser: /assets/images/screenshots/agentic-dev-teaser.webp
 classes: wide
 tags: ilai, ai
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/sara26-aa-contributions-chart.webp" alt="Bar chart: Sara26-aa monthly commits from March to November 2026, peaking in October at 422" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/agentic-dev-teaser.webp" alt="Watercolor: a human hand cuts a git branch, a crystalline teal hand grafts it — the handover" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
   Eight months, 38 repositories, 1,696 commits. The peak is October: 422.
@@ -57,9 +57,13 @@ Then: the marketing site (135 commits), the ILAI backend (77), the ILAI site (73
 
 Each repository has a different story. Some were touched for weeks in a row, others for a single intensive week. The pattern isn't uniform: it's the pattern of a team working on multiple fronts.
 
+<p style="text-align:center;">
+  <img src="/assets/images/screenshots/sara26-aa-contributions-chart.webp" alt="Bar chart: Sara26-aa monthly commits from March to November 2026, peaking in October at 422" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+</p>
+
 ## The pace
 
-The chart above shows commits per month. The peak is October: 422 commits, 93 merged PRs. September was the second most intense month: 380 commits, 177 merged PRs.
+Commits per month, peaking in October (422) with September second (380):
 
 The average is **~10 commits per working day** and **~3.5 merged PRs per day**.
 
