@@ -14,10 +14,10 @@ tags: ilai, ai, privacy
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/manifesto-private-ai-teaser.webp" alt="A hand holding a glass bowl: inside it, a glowing drop and a coiled thread, both being held" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/manifesto-private-ai-teaser.webp" alt="A stone well with water at dusk: the water stays in, the sky stays out" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
-  The moat isn't the drop, or the thread. It's that they stay in a bowl you're holding — not in an account someone else can close.
+  The moat isn't the water. It's that it stays in the well that's yours — not in an account someone else can close.
 </p>
 
 **"But the subscription is cheaper and good enough. Why would I care where it runs?"**

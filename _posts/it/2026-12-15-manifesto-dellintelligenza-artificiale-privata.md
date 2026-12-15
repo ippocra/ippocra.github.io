@@ -14,10 +14,10 @@ tags: ilai, ai, privacy
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/manifesto-private-ai-teaser.webp" alt="Una mano che tiene un piatto di vetro: al suo interno una goccia luminosa e un filo arrotolato, entrambi trattenuti" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/manifesto-private-ai-teaser.webp" alt="Un pozzo di pietra con l'acqua al tramonto: l'acqua resta dentro, il cielo resta fuori" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
-  Il fossato non è la goccia, né il filo. È che restano in un piatto che hai in mano — e non in un conto che qualcun altro può chiudere.
+  Il fossato non è l'acqua. È che resta nel pozzo che è tuo — non in un conto che qualcun altro può chiudere.
 </p>
 
 **"Ma l'abbonamento costa meno e basta. Perché dovrei curarmi di dove gira?"**
