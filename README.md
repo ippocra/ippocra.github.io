@@ -19,23 +19,6 @@ This repository is the **single source of truth for all Ippocra marketing conten
 
 **All static marketing content lives here.** The `ilai-site` repo does not serve any marketing pages; it only handles API endpoints and 301 redirects.
 
-## Free Tools (Lead Magnets)
-
-These are interactive, no-signup tools designed for SEO and lead capture. They live in this repo and are tracked with dedicated Umami events.
-
-### Ippo — Emergency Medical Documents Checklist
-
-- **URL:** `/ippo/checklist-emergenza/`
-- **Files:** `_pages/it/ippo-checklist-emergenza.md`, `assets/js/checklist-emergenza.js`, `assets/css/checklist-emergenza.css`
-- **Umami events:** `checklist-page-10s`, `checklist-pdf-generated`, `checklist-pdf-downloaded`
-
-### ILAI — Trade Markup Calculator
-
-- **URL:** `/ilai/calcolo-ricarico-artigiano/` (IT) · `/en/ilai/calcolo-ricarico-artigiano/` (EN)
-- **Files:** `_pages/it/ilai-calcolo-ricarico.md`, `_pages/en/ilai-calcolo-ricarico.md`, `assets/js/calcolo-ricarico.js`
-- **Umami events:** `calculation-completed`, `email-capture-success`, `email-capture-failed`, `calc-page-10s`
-- **Email capture:** POSTs to `https://ilai.ippocra.com/api/submit` (served by ilai-site backend)
-
 ## Development Set Up
 
 ### Ruby install
