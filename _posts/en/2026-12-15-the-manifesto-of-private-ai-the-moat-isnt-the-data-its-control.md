@@ -1,10 +1,10 @@
 ---
 title: "Manifesto of Private AI: control is the moat"
 categories: ai, privacy, business
-excerpt: "The model, the tool, and the interface slide to zero. Two things don't: your data, and your competence. You pay to deposit both in an account someone can close."
+excerpt: "The model, the tool, and the interface tend to equality. Two things don't: your data, and your competence. You pay to deposit both in an account someone can close."
 permalink: /manifesto-private-ai
 lang: en
-description: "The model, the tool, and the interface become commodities. The only things you own are your context and your competence. Private AI keeps both yours."
+description: "The model, the tool, and the interface become replaceable. The only things you own are your context and your competence. Private AI keeps both yours."
 keywords: private AI, local AI, data sovereignty, data control, business competence, competitive advantage, AI for business, AI for SMEs, AI without cloud, ILAI, Ippocra, on-premise AI
 page_id: manifesto-ia-privata
 header:

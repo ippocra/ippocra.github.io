@@ -1,10 +1,10 @@
 ---
 title: "Il manifesto dell'IA privata: il controllo"
 categories: ai, privacy, business
-excerpt: "Modello, strumento e interfaccia tendono a zero. Due cose no: i dati e la competenza. Stai pagando per depositarli in un conto che qualcun altro può chiudere."
+excerpt: "Modello, strumento e interfaccia tendono all'eguaglianza. Due cose no: i dati e la competenza. Stai pagando per depositarli in un conto che qualcun altro può chiudere."
 permalink: /manifesto-ia-privata
 lang: it
-description: "Il modello, lo strumento e l'interfaccia diventano banali. Le uniche cose che possiedi sono il tuo contesto e la tua competenza. L'IA privata li mantiene tuoi."
+description: "Il modello, lo strumento e l'interfaccia diventano rimpiazzabili. Le uniche cose che possiedi sono il tuo contesto e la tua competenza. L'IA privata li mantiene tuoi."
 keywords: IA privata, intelligenza artificiale locale, data sovereignty, sovrainformatica, competenza aziendale, vantaggio competitivo, IA per aziende, IA per PMI, private AI, controllo dei dati, IA senza cloud, ILAI, Ippocra
 page_id: manifesto-ia-privata
 header:
