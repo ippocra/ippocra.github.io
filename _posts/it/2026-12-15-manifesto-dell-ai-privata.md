@@ -34,7 +34,7 @@ Due cose no.
 
 **Il tuo contesto.** I dati: i nomi dei clienti, i prezzi, i margini, i fornitori, i documenti, le procedure. Tutto quello che ha reso la tua azienda *la tua* azienda.
 
-**La tua competenza.** L'abilità: il modo in cui fai il lavoro, i giudizi che hai affinato in anni, le regole non scritte che sai ma non hai mai scritto. Il "come" che è il vero capitale di un'attività che non è solo un patrimonio. Il perché ha
+**La tua competenza.** L'abilità: il modo in cui fai il lavoro, i giudizi che hai affinato in anni, le regole non scritte che sai ma non hai mai scritto. Il "come" che è il vero capitale di un'attività che non è solo un patrimonio. Il "perché" ha
 senso farlo, con quali metri di giudizio decidi se un lavoro è fatto bene o no. Questi due sono solo tuoi, e devono 
 rimanere tuoi.
 

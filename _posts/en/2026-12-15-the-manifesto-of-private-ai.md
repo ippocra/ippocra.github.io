@@ -34,7 +34,7 @@ Two things aren't.
 
 **Your context.** The data: client names, prices, margins, suppliers, documents, procedures. Everything that made your company *your* company.
 
-**Your competence.** The skill: the way you do the work, the judgements you've refined over years, the unwritten rules you know but never wrote down. The "how" that is the real capital of a business that isn't just an asset. The why it makes sense to do it, the criteria you use to decide whether a job is done well or not. These two are yours alone, and they must remain yours.
+**Your competence.** The skill: the way you do the work, the judgements you've refined over years, the unwritten rules you know but never wrote down. The "how" that is the real capital of a business that isn't just an asset. The "why" it makes sense to do it, the criteria you use to decide whether a job is done well or not. These two are yours alone, and they must remain yours.
 
 Everything else — the model, the tool, the interface — you can rent. These two things you can't. And they're exactly the two things a cloud subscription asks you to hand over.
 
