@@ -1,5 +1,5 @@
 ---
-title: "Il manifesto dell'IA privata: il controllo"
+title: "Manifesto dell'AI privata"
 categories: ai, privacy, business
 excerpt: "Modello, strumento e interfaccia tendono all'eguaglianza. Due cose no: i dati e la competenza. Stai pagando per depositarli in un conto che qualcun altro può chiudere."
 permalink: /manifesto-ia-privata

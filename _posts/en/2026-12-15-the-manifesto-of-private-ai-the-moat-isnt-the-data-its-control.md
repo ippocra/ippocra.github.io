@@ -1,5 +1,5 @@
 ---
-title: "Manifesto of Private AI: control is the moat"
+title: "Manifesto of Private AI"
 categories: ai, privacy, business
 excerpt: "The model, the tool, and the interface tend to equality. Two things don't: your data, and your competence. You pay to deposit both in an account someone can close."
 permalink: /manifesto-private-ai
