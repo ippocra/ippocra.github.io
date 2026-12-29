@@ -697,12 +697,13 @@ body {
   line-height: 1.6;
 }
 
-.form-group .honeypot {
+.contact-form .honeypot {
   position: absolute;
   left: -9999px;
   width: 1px;
   height: 1px;
   overflow: hidden;
+  opacity: 0;
 }
 
 /* ============================================
