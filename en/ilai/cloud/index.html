@@ -122,7 +122,7 @@
         <span class="hero-point">🛡️ Inference certified <strong>Zero Data Retention</strong> (Regolo)</span>
       </div>
       <div class="hero-cta-group">
-        <a href="/en/ilai/#contact" class="btn btn-primary btn-hero" data-track="contact-cta">Request your unit →</a>
+        <a href="#request" class="btn btn-primary btn-hero" data-track="contact-cta">Request your unit →</a>
         <a href="/en/ilai/" class="btn btn-outline">See ILAI on-prem</a>
       </div>
     </div>
@@ -213,14 +213,28 @@
     </div>
   </section>
 
-  <section class="section contact page-divider">
+  <section class="section contact page-divider" id="request">
     <div class="container">
-      <div class="section-label fade-in">Next step</div>
-      <h2 class="section-title fade-in">Request your unit.</h2>
-      <p class="page-subtitle fade-in">Tell us the workflow you'd like to delegate: we'll get back to you, confirm the setup and provision your ILAI Cloud unit. If you later want to move it on-prem, it is the same system — no starting from scratch.</p>
-      <div class="hero-cta-group">
-        <a href="/en/ilai/#contact" class="btn btn-primary btn-hero" data-track="contact-cta">Request your unit →</a>
-        <a href="/en/ilai/" class="btn btn-outline">See ILAI on-prem</a>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="section-label fade-in">Next step</div>
+          <h2 class="section-title fade-in">Request your unit.</h2>
+          <p class="fade-in" style="color: var(--text-muted); margin-bottom: 32px; max-width: 440px; line-height: 1.7;">Leave your details: we'll get back to you to confirm the setup and provision your ILAI Cloud unit. No obligation — if you later want to move it on-prem, it's the same system.</p>
+          <div class="contact-details fade-in"><p><strong>Prefer email?</strong></p><a href="mailto:info@ippocra.com" class="contact-email">info@ippocra.com</a></div>
+        </div>
+        <form class="contact-form fade-in" id="cloud-interest-form" data-api="https://ilai.ippocra.com/api/cloud-interest" novalidate>
+          <div class="form-group"><label for="ci-name">Name *</label><input type="text" id="ci-name" name="name" required placeholder="Your name" autocomplete="name" /></div>
+          <div class="form-group"><label for="ci-email">Email *</label><input type="email" id="ci-email" name="email" required placeholder="you@company.com" autocomplete="email" /></div>
+          <div class="form-group"><label for="ci-company">Company</label><input type="text" id="ci-company" name="company" placeholder="Your company name" autocomplete="organization" /></div>
+          <div class="form-group"><label for="ci-intent">What interests you most?</label><select id="ci-intent" name="intent"><option value="">Select (optional)</option><option value="cloud-now">Start in the cloud, now</option><option value="cloud-to-onprem">Start in the cloud, then move on-prem</option><option value="evaluating">Just evaluating</option></select></div>
+          <div class="form-group"><label for="ci-workflow">What should ILAI do?</label><textarea id="ci-workflow" name="workflow" rows="3" placeholder="Optional: a couple of lines on documents or workflows to delegate..."></textarea></div>
+          <div class="form-group"><label for="ci-phone">Phone</label><input type="tel" id="ci-phone" name="phone" placeholder="Optional" autocomplete="tel" /></div>
+          <input type="text" class="honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-group consent-row"><input type="checkbox" id="ci-consent" name="consent" required /><label for="ci-consent">I agree to be contacted by Ippocra about this request and I have read the <a href="/en/legal/policy/">Privacy Policy</a>. *</label></div>
+          <button type="submit" class="btn btn-primary btn-large" data-track="cloud-interest-submit">Request your unit →</button>
+          <p class="contact-form-success" style="display:none;color:#2ecc71;font-weight:600;">Thanks — request received. We'll get back to you to confirm the setup.</p>
+          <p class="contact-form-error" style="display:none;color:#e74c3c;font-weight:600;"></p>
+        </form>
       </div>
     </div>
   </section>
@@ -229,5 +243,6 @@
   <div id="footer-placeholder"></div>
   <script src="/ilai/script.js"></script>
   <script src="/tracking.js"></script>
+  <script src="/ilai/contact-form.js"></script>
 </body>
 </html>

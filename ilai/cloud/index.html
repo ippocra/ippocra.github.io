@@ -121,7 +121,7 @@
         <span class="hero-point">🛡️ Inferenza certificata <strong>Zero Data Retention</strong> (Regolo)</span>
       </div>
       <div class="hero-cta-group">
-        <a href="/ilai/#contact" class="btn btn-primary btn-hero" data-track="contact-cta">Richiedi la tua unità →</a>
+        <a href="#richiedi" class="btn btn-primary btn-hero" data-track="contact-cta">Richiedi la tua unità →</a>
         <a href="/ilai/" class="btn btn-outline">Scopri ILAI locale</a>
       </div>
     </div>
@@ -212,14 +212,28 @@
     </div>
   </section>
 
-  <section class="section contact page-divider">
+  <section class="section contact page-divider" id="richiedi">
     <div class="container">
-      <div class="section-label fade-in">Prossimo passo</div>
-      <h2 class="section-title fade-in">Richiedi la tua unità.</h2>
-      <p class="page-subtitle fade-in">Raccontaci il workflow che vorresti delegare: ti ricontattiamo, confermiamo la configurazione e provisioniamo la tua unità ILAI Cloud. Se in futuro vorrai spostarla in sede, è lo stesso sistema — nessuna ripartenza da zero.</p>
-      <div class="hero-cta-group">
-        <a href="/ilai/#contact" class="btn btn-primary btn-hero" data-track="contact-cta">Richiedi la tua unità →</a>
-        <a href="/ilai/" class="btn btn-outline">Vedi ILAI locale</a>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="section-label fade-in">Prossimo passo</div>
+          <h2 class="section-title fade-in">Richiedi la tua unità.</h2>
+          <p class="fade-in" style="color: var(--text-muted); margin-bottom: 32px; max-width: 440px; line-height: 1.7;">Lascia i tuoi dati: ti ricontattiamo per confermare la configurazione e provisionare la tua unità ILAI Cloud. Nessun impegno: se poi vorrai spostarla in sede, è lo stesso sistema.</p>
+          <div class="contact-details fade-in"><p><strong>Preferisci scrivere?</strong></p><a href="mailto:info@ippocra.com" class="contact-email">info@ippocra.com</a></div>
+        </div>
+        <form class="contact-form fade-in" id="cloud-interest-form" data-api="https://ilai.ippocra.com/api/cloud-interest" novalidate>
+          <div class="form-group"><label for="ci-name">Nome *</label><input type="text" id="ci-name" name="name" required placeholder="Il tuo nome" autocomplete="name" /></div>
+          <div class="form-group"><label for="ci-email">Email *</label><input type="email" id="ci-email" name="email" required placeholder="nome@azienda.it" autocomplete="email" /></div>
+          <div class="form-group"><label for="ci-company">Azienda</label><input type="text" id="ci-company" name="company" placeholder="Nome della tua azienda" autocomplete="organization" /></div>
+          <div class="form-group"><label for="ci-intent">Cosa ti interessa di più?</label><select id="ci-intent" name="intent"><option value="">Seleziona (facoltativo)</option><option value="cloud-now">Parto in cloud, subito</option><option value="cloud-to-onprem">Parto in cloud, poi passo in sede</option><option value="evaluating">Sto valutando</option></select></div>
+          <div class="form-group"><label for="ci-workflow">Cosa dovrebbe fare ILAI?</label><textarea id="ci-workflow" name="workflow" rows="3" placeholder="Facoltativo: un paio di righe su documenti o workflow da delegare..."></textarea></div>
+          <div class="form-group"><label for="ci-phone">Telefono</label><input type="tel" id="ci-phone" name="phone" placeholder="Facoltativo" autocomplete="tel" /></div>
+          <input type="text" class="honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-group consent-row"><input type="checkbox" id="ci-consent" name="consent" required /><label for="ci-consent">Accetto di essere ricontattato da Ippocra per questa richiesta e prendo atto dell'<a href="/legal/policy/">Informativa sulla Privacy</a>. *</label></div>
+          <button type="submit" class="btn btn-primary btn-large" data-track="cloud-interest-submit">Richiedi la tua unità →</button>
+          <p class="contact-form-success" style="display:none;color:#2ecc71;font-weight:600;">Grazie — richiesta ricevuta. Ti ricontatteremo per confermare la configurazione.</p>
+          <p class="contact-form-error" style="display:none;color:#e74c3c;font-weight:600;"></p>
+        </form>
       </div>
     </div>
   </section>
@@ -228,5 +242,6 @@
   <div id="footer-placeholder"></div>
   <script src="/ilai/script.js"></script>
   <script src="/tracking.js"></script>
+  <script src="/ilai/contact-form.js"></script>
 </body>
 </html>

@@ -668,6 +668,43 @@ body {
   min-height: 120px;
 }
 
+.form-group select {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--text);
+  outline: none;
+}
+
+.form-group input[type="checkbox"] {
+  width: auto;
+  padding: 0;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.form-group.consent-row {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.form-group.consent-row label {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.form-group .honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* ============================================
    FOOTER
    ============================================ */

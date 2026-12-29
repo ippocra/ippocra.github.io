@@ -1,29 +1,22 @@
 /**
  * ILAI — Contact form handler.
  *
- * The contact forms on ilai.ippocra.com (and, cross-site, on
- * ideallab.ippocra.com) used to POST to a mailto: URI, which browsers
- * cannot handle — submissions were silently discarded. This script
- * intercepts the form and forwards name/email/message to the intake API
- * at /api/contact (on ilai.ippocra.com), which emails info@ippocra.com.
+ * Intercepts any form with class "contact-form" and POSTs every named field
+ * as JSON to the intake API (endpoint from the form's data-api attribute,
+ * default /api/contact on ilai.ippocra.com). Used by:
+ *   - the homepage contact form (/api/contact — name/email/message)
+ *   - the ILAI Cloud interest form (/api/cloud-interest — name/email required,
+ *     company/intent/workflow/phone optional)
  *
  * Usage: include after script.js, before </body>.
- *   <script src="/contact-form.js"></script>
+ *   <script src="/ilai/contact-form.js"></script>
  * Cross-site pages may pass the endpoint via data-api on the form.
  */
 (function () {
   'use strict';
 
   var DEFAULT_ENDPOINT = '/api/contact';
-  var EMAIL_RE = /^\w[\w.\-+]*@[\w.\-]+\.\w{2,}$/;
-
-  function t(form, key) {
-    var el = form.querySelector('.contact-form-msg-' + key);
-    if (!el) return null;
-    el.style.display = '';
-    el.textContent = '';
-    return el;
-  }
+  var EMAIL_RE = /^\w[\w.+-]*@[\w.-]+\.\w{2,}$/;
 
   function showSuccess(form) {
     var ok = form.querySelector('.contact-form-success');
@@ -36,7 +29,7 @@
   }
 
   function showError(form, message) {
-    var el = t(form, 'error');
+    var el = form.querySelector('.contact-form-error');
     if (el) {
       el.style.display = 'block';
       el.textContent = message;
@@ -45,23 +38,48 @@
     }
   }
 
+  function isItalian() {
+    return (document.documentElement.lang || '').toLowerCase().indexOf('it') === 0;
+  }
+
   function initForm(form) {
     var endpoint = form.getAttribute('data-api') || DEFAULT_ENDPOINT;
+    var formStartTs = Date.now();
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
-      var name = (form.elements.name ? form.elements.name.value : '').trim();
-      var email = (form.elements.email ? form.elements.email.value : '').trim().toLowerCase();
-      var message = (form.elements.message ? form.elements.message.value : '').trim();
-      var isItalian = (document.documentElement.lang || '').toLowerCase().indexOf('it') === 0;
+      var payload = {
+        page: window.location.origin + window.location.pathname,
+        form_start_ts: formStartTs
+      };
+      var missing = false;
+      var badEmail = false;
 
-      if (!name || !email || !message) {
-        showError(form, isItalian ? 'Per favore compila tutti i campi.' : 'Please fill in all fields.');
+      for (var i = 0; i < form.elements.length; i++) {
+        var el = form.elements[i];
+        if (!el.name || el.type === 'submit' || el.type === 'button') continue;
+        if (el.type === 'checkbox') {
+          payload[el.name] = el.checked ? 'on' : '';
+        } else if (el.type === 'radio') {
+          if (el.checked) payload[el.name] = el.value;
+        } else {
+          payload[el.name] = el.value.trim();
+        }
+        if (el.required) {
+          if (el.type === 'checkbox' ? !el.checked : !payload[el.name]) missing = true;
+        }
+        if ((el.type === 'email' || el.name === 'email') && payload[el.name] && !EMAIL_RE.test(payload[el.name])) {
+          badEmail = true;
+        }
+      }
+
+      if (missing) {
+        showError(form, isItalian() ? 'Per favore compila tutti i campi obbligatori.' : 'Please fill in all required fields.');
         return;
       }
-      if (!EMAIL_RE.test(email)) {
-        showError(form, isItalian ? 'Per favore inserisci un indirizzo email valido.' : 'Please enter a valid email address.');
+      if (badEmail) {
+        showError(form, isItalian() ? 'Per favore inserisci un indirizzo email valido.' : 'Please enter a valid email address.');
         return;
       }
 
@@ -69,15 +87,8 @@
       var originalLabel = btn ? btn.textContent : '';
       if (btn) {
         btn.disabled = true;
-        btn.textContent = isItalian ? 'Invio…' : 'Sending…';
+        btn.textContent = isItalian() ? 'Invio…' : 'Sending…';
       }
-
-      var payload = {
-        name: name,
-        email: email,
-        message: message,
-        page: window.location.origin + window.location.pathname
-      };
 
       fetch(endpoint, {
         method: 'POST',
@@ -90,12 +101,12 @@
             form.reset();
             showSuccess(form);
           } else {
-            showError(form, isItalian ? "Si è verificato un errore. Per favore riprova o scrivi a info@ippocra.com." : "Something went wrong. Please try again or email info@ippocra.com.");
+            showError(form, isItalian() ? 'Si è verificato un errore. Per favore riprova o scrivi a info@ippocra.com.' : 'Something went wrong. Please try again or email info@ippocra.com.');
             if (btn) { btn.disabled = false; btn.textContent = originalLabel; }
           }
         })
         .catch(function () {
-          showError(form, isItalian ? "Si è verificato un errore di rete. Per favore riprova o scrivi a info@ippocra.com." : "Network error. Please try again or email info@ippocra.com.");
+          showError(form, isItalian() ? 'Si è verificato un errore di rete. Per favore riprova o scrivi a info@ippocra.com.' : 'Network error. Please try again or email info@ippocra.com.');
           if (btn) { btn.disabled = false; btn.textContent = originalLabel; }
         });
     });
