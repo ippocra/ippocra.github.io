@@ -52,7 +52,14 @@ Non "quanto costa?" ma **chi possiede il lavoro di mantenerlo vivo?** Se hai ing
 
 In entrambi i casi, la peggiore è l'opzione che sembra più economica questo mese: un abbonamento che fattura a uso, su dati che escono dall'edificio, per una capacità che resta in un account altrui.
 
-Prossimo nella serie: [perché i tuoi dati devono restare in azienda](/perche-i-dati-devono-restare-in-azienda).
+## Prossimo nella serie
+
+<p style="text-align:center;">
+  <img src="/assets/images/screenshots/data-stays-home-teaser.webp" alt="Una piccola casa al crepuscolo, luce calda che esce dalle finestre, documenti e dati custoditi al sicuro dentro le mura" style="max-width:760px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+</p>
+<p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.9rem;">
+  <strong>Perché i tuoi dati devono restare in azienda</strong> — il prossimo post della serie. In uscita: 6 gennaio 2026.
+</p>
 
 ---
 

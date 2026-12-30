@@ -52,7 +52,14 @@ Not "how much does it cost?" but **who owns the work of keeping it alive?** If y
 
 Either way, the worst option is the one that looks cheapest this month: a subscription that bills per use, on data that leaves the building, for a capability that stays in someone else's account.
 
-Next in the series: [why your data should stay in your company](/en/why-your-data-should-stay-in-your-company).
+## Next in the series
+
+<p style="text-align:center;">
+  <img src="/assets/images/screenshots/data-stays-home-teaser.webp" alt="A small house at dusk, warm light glowing from within, documents and data contained safely inside its walls" style="max-width:760px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+</p>
+<p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.9rem;">
+  <strong>Why your data should stay in your company</strong> — next in the series. Coming: 6 January 2026.
+</p>
 
 ---
 
