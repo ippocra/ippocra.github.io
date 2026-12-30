@@ -8,16 +8,16 @@ description: "Costruire l'agente AI da zero o prenderlo pronto? Il costo reale d
 keywords: costruire agente AI, agente AI pronto, costo agente AI, build vs buy AI, AI agent business, ILAI, AI locale per PMI, agente on-premise, costo AI
 page_id: build-vs-buy-agent
 header:
-    teaser: /assets/images/screenshots/managed-agent-orchestra-director.webp
+    teaser: /assets/images/screenshots/build-or-buy-teaser.webp
 classes: wide
 tags: ilai, ai
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/managed-agent-orchestra-director.webp" alt="Un direttore d'orchestra: una mente che dirige molti strumenti" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/build-or-buy-teaser.webp" alt="Un banco da lavoro di notte: a sinistra un agente meccanico a mezzo montaggio, ingranaggi e fili esposti, a destra lo stesso assemblato e acceso" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.9rem;">
-  Un agente è un direttore, non uno strumento. Costruire gli strumenti da sé è possibile — ma qualcuno deve dirigere, ogni giorno, per sempre.
+  A sinistra, l'agente a mezzo montaggio: ingranaggi, fili, tempo. A destra, lo stesso pronto e acceso: il lavoro che è già fatto.
 </p>
 
 Questo è il terzo post della serie aperta con [agente o chat](/agente-o-chat) e proseguita con [il costo vero di un abbonamento](/cloud-vs-locale-cost). La domanda ora è più semplice, e più difficile: se vuoi un agente che faccia davvero lavoro nella tua azienda, lo **costruisci** o lo **prendi pronto**?

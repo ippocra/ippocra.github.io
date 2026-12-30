@@ -8,16 +8,16 @@ description: "Build your AI agent yourself or buy one ready-made? The real cost 
 keywords: build your agent vs buy, local AI agent, AI agent business, DIY AI agent cost, buy AI agent, ILAI, local AI for SMEs, on-premise AI agent, AI agent cost
 page_id: build-vs-buy-agent
 header:
-    teaser: /assets/images/screenshots/managed-agent-orchestra-director.webp
+    teaser: /assets/images/screenshots/build-or-buy-teaser.webp
 classes: wide
 tags: ilai, ai
 ---
 
 <p style="text-align:center;">
-  <img src="/assets/images/screenshots/managed-agent-orchestra-director.webp" alt="An orchestra director: one mind conducting many instruments" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
+  <img src="/assets/images/screenshots/build-or-buy-teaser.webp" alt="A workbench at night: on the left a mechanical agent half assembled, gears and wires exposed, on the right the same machine fully assembled and powered on" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.9rem;">
-  An agent is a conductor, not an instrument. Building the instruments yourself is possible — but someone has to conduct, every day, forever.
+  On the left, the agent half built: gears, wires, time. On the right, the same one ready and powered on: the work already done.
 </p>
 
 This is the third post in the series that opened with [agent or chat](/en/agent-or-chat) and continued with [the real cost of a cloud subscription](/en/cloud-vs-local-cost). The question now is simpler, and harder: if you want an agent that actually does work in your company, do you **build it** or **buy it ready**?
