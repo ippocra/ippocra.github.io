@@ -4,7 +4,7 @@ categories: ai, business, cost
 excerpt: "Building your own AI agent looks cheaper on paper. It isn't — once you count the engineering hours, the maintenance, and the model bills. And buying a ready-made agent isn't what the subscription price suggests either. The honest comparison, with the numbers on the table."
 permalink: /build-your-agent-vs-buy-it-ready
 lang: en
-description: "Build your AI agent yourself or buy one ready-made? The real cost of DIY vs a local agent like ILAI — engineering time, maintenance, and model bills included. Honest numbers, no vendor promises."
+description: "Build your AI agent yourself or buy one ready-made? The real cost of DIY vs a local agent — engineering time, maintenance and model bills included."
 keywords: build your agent vs buy, local AI agent, AI agent business, DIY AI agent cost, buy AI agent, ILAI, local AI for SMEs, on-premise AI agent, AI agent cost
 page_id: build-vs-buy-agent
 header:

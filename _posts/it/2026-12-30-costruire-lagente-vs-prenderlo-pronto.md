@@ -1,10 +1,10 @@
 ---
-title: "Costruirti l'agente vs prenderlo pronto: quanto costa e quanto inquina"
+title: "Costruirti l'agente o prenderlo pronto: il costo vero"
 categories: ai, business, cost
 excerpt: "Costruirsi un agente AI da zero sembra più economico sulla carta. Non lo è, una volta contati le ore di ingegneria, la manutenzione e i costi dei modelli. E prendere un agente pronto non costa quello che suggerisce il prezzo di abbonamento. Il confronto onesto, con i numeri in tavola."
 permalink: /costruire-lagente-vs-prenderlo-pronto
 lang: it
-description: "Costruire l'agente AI da zero o prenderlo pronto? Il costo reale di build DIY vs agente locale come ILAI — ore di ingegneria, manutenzione e costi dei modelli inclusi. Numeri onesti, senza promesse di vendor."
+description: "Costruire l'agente AI da zero o prenderlo pronto? Il costo reale di build DIY vs agente locale: ore di ingegneria, manutenzione e costi dei modelli inclusi."
 keywords: costruire agente AI, agente AI pronto, costo agente AI, build vs buy AI, AI agent business, ILAI, AI locale per PMI, agente on-premise, costo AI
 page_id: build-vs-buy-agent
 header:
