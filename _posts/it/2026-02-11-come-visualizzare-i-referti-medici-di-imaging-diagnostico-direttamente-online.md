@@ -15,6 +15,7 @@ tags: ippo
 # 99% of impressions wasted). These 301s fold that fragmented equity into the canonical
 # URL so the page ranks on the consolidated signal.
 redirect_from:
+  - /come-visualizare-i-referti-medici-di-imaging-diagnostico-direttamente-online
   - /come-visualizzare-i-referti-medici-di-imaging-diagnostici-direttamente-online
   - /come-visualizzare-i-referti-medici-di-imaging-diagnostico-directamente-online
   - /come-visualizzare-i-referti-medici-di-imaging-direttamente-online
