@@ -58,15 +58,10 @@ The answers decide whether you have an agent, or only a subscription. Controllin
 
 The worst option is the one that looks simplest this month: a subscription you have no say in, on data that leaves the building, for a capability that stays in someone else's account.
 
-## Next in the series
+## ILAI, a private AI platform
 
-<p style="text-align:center;">
-  <img src="/assets/images/screenshots/data-stays-home-teaser.webp" alt="A small house at dusk, warm light glowing from within, documents and data contained safely inside its walls" style="max-width:760px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
-</p>
-<p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
-  <strong>Why your data should stay in your company</strong> — next in the series. Coming: 6 January 2026.
-</p>
+ILAI is a private AI platform: it runs inside your company, or on Italian infrastructure when you prefer to start that way, and it adapts to your needs. The "skills" are trained on your documents, your workflows, and the rules you set yourself. It's not a generic agent on subscription: it's a tool that becomes yours, because it learns to work the way you work.
 
 ---
 
-[Want to understand what this means for your company? Let's talk.](/en/ilai/cloud/)
+[Discover ILAI, Ippocra's private AI platform.](/en/ilai/)

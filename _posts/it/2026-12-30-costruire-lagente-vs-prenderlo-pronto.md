@@ -58,15 +58,10 @@ Le risposte decidono se hai un agente, o solo un abbonamento. Controllare signif
 
 La peggiore è l'opzione che sembra più semplice questo mese: un abbonamento su cui non hai voce in capitolo, su dati che escono dall'edificio, per una capacità che resta in un account altrui.
 
-## Prossimo nella serie
+## ILAI, una piattaforma AI privata
 
-<p style="text-align:center;">
-  <img src="/assets/images/screenshots/data-stays-home-teaser.webp" alt="Una piccola casa al crepuscolo, luce calda che esce dalle finestre, documenti e dati custoditi al sicuro dentro le mura" style="max-width:760px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
-</p>
-<p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
-  <strong>Perché i tuoi dati devono restare in azienda</strong> — il prossimo post della serie. In uscita: 6 gennaio 2026.
-</p>
+ILAI è una piattaforma di AI privata: gira dentro la tua azienda, o su infrastruttura italiana quando preferisci partire così, e si adatta alle tue esigenze. I "skills" vengono addestrati sui tuoi documenti, sui tuoi workflow e sulle regole che decidi tu. Non è un agente generico in abbonamento: è uno strumento che diventa tuo, perché impara a lavorare come lavori tu.
 
 ---
 
-[Vuoi capire cosa significa per la tua azienda? Parliamone.](/it/ilai/cloud/)
+[Scopri ILAI, la piattaforma AI privata di Ippocra.](/ilai/)
