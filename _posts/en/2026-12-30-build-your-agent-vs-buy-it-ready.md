@@ -1,5 +1,5 @@
 ---
-title: "Who controls your agent? Rent it or build it"
+title: "Who controls your agent?"
 categories: news
 excerpt: "Rent or build an AI agent? Who decides where the data runs, what the agent can do, and what happens when the vendor changes the rules."
 permalink: /who-controls-your-agent

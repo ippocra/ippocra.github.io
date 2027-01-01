@@ -1,5 +1,5 @@
 ---
-title: "Chi controlla il tuo agente? Affittarlo o costruirlo"
+title: "Chi controlla il tuo agente?"
 categories: news
 excerpt: "Affittare o costruire un agente AI? Chi decide dove girano i dati, cosa sa fare e cosa succede se il fornitore cambia le regole."
 permalink: /chi-controlla-il-tuo-agente
