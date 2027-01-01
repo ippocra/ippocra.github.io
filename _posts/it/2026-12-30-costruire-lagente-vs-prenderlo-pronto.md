@@ -30,8 +30,6 @@ Un abbonamento cloud è un affitto, nel senso pieno della parola. Paghi per usar
 
 E i dati? Viaggiano dove gira il modello. Per una chat personale va bene: è esattamente quello che paghi. Per un agente che legge i preventivi, le fatture e le richieste dei clienti, significa che il lavoro più delicato dell'azienda passa per un account altrui. Il [post sugli abbonamenti](/cloud-vs-locale-cost) ha mostrato cosa succede a quel modello quando i volumi diventano reali.
 
-Per una chat personale, un abbonamento va benissimo: lì non c'è controllo da esercitare, e non serve.
-
 ## Costruirlo: controlli tutto, e paghi con il tempo
 
 Costruire è l'opposto dell'affitto. Nessun fornitore decide per te: i dati restano dove vuoi, le regole sono le tue, e l'agente impara i tuoi workflow nel modo in cui li hai pensati. Per un'azienda il cui mestiere è costruire software, è la risposta giusta, e lo diciamo volentieri.
