@@ -30,7 +30,7 @@ A cloud subscription is a rental, in the full sense of the word. You pay to use 
 
 And the data? It travels where the model runs. For a personal chat that's fine: it's exactly what you're paying for. For an agent that reads quotes, invoices, and customer requests, it means the company's most sensitive work passes through someone else's account. The [subscription post](/en/cloud-vs-local-cost) showed what happens to that model when volumes become real.
 
-If all you want is a chat for personal questions, take the subscription and don't think twice. That's not what we sell, and it's perfectly fine for that purpose.
+For a personal chat, a subscription is perfectly fine: there's no control to exercise there, and none is needed.
 
 ## Building it: you control everything, and pay with time
 
