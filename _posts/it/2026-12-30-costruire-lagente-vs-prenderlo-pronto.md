@@ -17,7 +17,7 @@ tags: ilai, ai
   <img src="/assets/images/screenshots/build-or-buy-teaser.webp" alt="Un banco da lavoro di notte: a sinistra un agente meccanico a mezzo montaggio, ingranaggi e fili esposti, a destra lo stesso assemblato e acceso" style="max-width:920px;width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(15,59,46,0.10);margin:1.5rem 0;"/>
 </p>
 <p style="text-align:center;font-size:0.92rem;color:#5b6b63;margin-top:-0.6rem;">
-  A sinistra, l'agente a mezzo montaggio: il controllo è tuo, e con esso tutto il lavoro che lo segue. A destra, lo stesso pronto e acceso: il controllo senza il banco da lavoro.
+  A sinistra, l'agente a mezzo montaggio: il controllo è tuo, ma anche tutto il lavoro che ne segue. A destra, lo stesso pronto e acceso: tutte le capacità dell'AI, con la possibilità di decidere cosa condividere e cosa tenere privato — senza essere alla mercé di qualcun altro.
 </p>
 
 Questo è il terzo post della serie aperta con [agente o chat](/agente-o-chat) e proseguita con [il costo vero di un abbonamento](/cloud-vs-locale-cost). La domanda ora sembra semplice: se vuoi un agente che faccia davvero lavoro nella tua azienda, lo **affitti**, lo **costruisci** o lo **prendi pronto**?
